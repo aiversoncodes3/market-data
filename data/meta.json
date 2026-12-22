@@ -1,1 +1,1 @@
-{"generated_at":"2026-12-18T20:00:41-05:00","rows":{"prices":414,"live":22,"yields":128,"oil":128,"inflation":37},"tickers_missing":[],"errors":[]}
+{"generated_at":"2026-12-21T22:00:01-05:00","rows":{"prices":391,"live":22,"yields":128,"oil":128,"inflation":37},"tickers_missing":["XLK"],"errors":["XLK: no daily closes"]}
