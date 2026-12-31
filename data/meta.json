@@ -1,1 +1,1 @@
-{"generated_at":"2026-12-29T21:24:58-05:00","rows":{"prices":414,"live":22,"yields":128,"oil":128,"inflation":37},"tickers_missing":[],"errors":[]}
+{"generated_at":"2026-12-30T21:08:19-05:00","rows":{"prices":414,"live":18,"yields":128,"oil":128,"inflation":37},"tickers_missing":[],"errors":["ES=F intraday: ValueError: empty result","NQ=F intraday: ValueError: empty result","YM=F intraday: ValueError: empty result","RTY=F intraday: ValueError: empty result"]}
